@@ -1,0 +1,7 @@
+{
+  "name": "Copy of RupayX-INDIA",
+  "description": "test",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
